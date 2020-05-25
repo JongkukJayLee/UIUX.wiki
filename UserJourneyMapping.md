@@ -15,6 +15,6 @@ Customer Journey Map
   * datapoints on product usage
   * customer feedback processes
   * focus groups
-
+* Map out the process
 
 
