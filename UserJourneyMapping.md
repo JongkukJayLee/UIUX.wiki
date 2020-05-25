@@ -18,3 +18,17 @@ Customer Journey Map
 * Map out the process
 
 ![jm](https://github.com/JongkukJayLee/UIUX/blob/master/images/u1.jpg)
+
+Learning Design Thinking: Lead Change in Your Organization
+==========================================================
+
+Creating the journey map
+------------------------
+https://www.linkedin.com/learning/learning-design-thinking-lead-change-in-your-organization/creating-the-journey-map?u=2169170
+
+![jm](https://github.com/JongkukJayLee/UIUX/blob/master/images/u2.jpg)
+
+![jm](https://github.com/JongkukJayLee/UIUX/blob/master/images/u3.jpg)
+
+![jm](https://github.com/JongkukJayLee/UIUX/blob/master/images/u4.jpg)
+
