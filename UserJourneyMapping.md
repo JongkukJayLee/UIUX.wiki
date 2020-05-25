@@ -11,6 +11,7 @@ Customer Journey Map
 * Product and Organization goals
 * Identify persona and goals
 * Customer product experience
+
 ** formal user research team
 ** datapoints on product usage
 ** customer feedback processes
