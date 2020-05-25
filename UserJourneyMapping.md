@@ -17,4 +17,4 @@ Customer Journey Map
   * focus groups
 * Map out the process
 
-
+![jm](https://github.com/JongkukJayLee/UIUX/blob/master/images/u1.jpg)
